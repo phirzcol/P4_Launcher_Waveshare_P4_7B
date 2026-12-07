@@ -1,0 +1,71 @@
+Command: ninja all
+[1/9] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D "E:\expansion branch\ESP32_P4_Launcher-main\launcher\build_waveshare_p4_7b\bootloader\esp-idf\esptool_py" && E:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x2000 "E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/bootloader/bootloader.bin""
+Bootloader binary size 0x58d0 bytes. 0x730 bytes (7%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/lx_loader/CMakeFiles/__idf_lx_loader.dir/lx_svc_jpeg.c.obj
+FAILED: esp-idf/lx_loader/CMakeFiles/__idf_lx_loader.dir/lx_svc_jpeg.c.obj 
+ccache E:\Espressif\tools\riscv32-esp-elf\esp-14.2.0_20260121\riscv32-esp-elf\bin\riscv32-esp-elf-gcc.exe -DESP_PLATFORM -DIDF_VER=\"v5.5.6-dirty\" -DSOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE -DSOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ -D_GLIBCXX_HAVE_POSIX_SEMAPHORE -D_GLIBCXX_USE_POSIX_SEMAPHORE -D_GNU_SOURCE -D_POSIX_READER_WRITER_LOCKS -I"E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/config" -I"E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/include" -I"E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader" -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/newlib/platform_include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/freertos/config/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/freertos/config/include/freertos -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/freertos/config/riscv/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/freertos/FreeRTOS-Kernel/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/freertos/FreeRTOS-Kernel/portable/riscv/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/freertos/FreeRTOS-Kernel/portable/riscv/include/freertos -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/freertos/esp_additions/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_hw_support/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_hw_support/include/soc -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_hw_support/include/soc/esp32p4 -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_hw_support/dma/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_hw_support/ldo/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_hw_support/debug_probe/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_hw_support/mspi_timing_tuning/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_hw_support/mspi_timing_tuning/tuning_scheme_impl/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_hw_support/power_supply/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_hw_support/port/esp32p4/. -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_hw_support/port/esp32p4/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_hw_support/port/esp32p4/private_include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_hw_support/mspi_timing_tuning/port/esp32p4/. -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/heap/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/heap/tlsf -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/log/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/soc/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/soc/esp32p4 -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/soc/esp32p4/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/soc/esp32p4/register/hw_ver1 -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/hal/platform_port/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/hal/esp32p4/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/hal/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_rom/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_rom/esp32p4/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_rom/esp32p4/include/esp32p4 -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_rom/esp32p4 -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_common/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_system/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_system/port/soc -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_system/port/include/riscv -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_system/port/include/private -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/riscv/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/lwip/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/lwip/include/apps -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/lwip/include/apps/sntp -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/lwip/lwip/src/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/lwip/port/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/lwip/port/freertos/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/lwip/port/esp32xx/include -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/lwip/port/esp32xx/include/arch -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/lwip/port/esp32xx/include/sys -I"E:/expansion branch/ESP32_P4_Launcher-main/components/papp_abi/include" -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_mm/include -I"E:/expansion branch/ESP32_P4_Launcher-main/components/lx_common/include" -I"E:/expansion branch/ESP32_P4_Launcher-main/components/bsp/include" -I"E:/expansion branch/ESP32_P4_Launcher-main/components/lx_comp/include" -I"E:/expansion branch/ESP32_P4_Launcher-main/components/lx_audio/include" -I"E:/expansion branch/ESP32_P4_Launcher-main/components/lx_input/include" -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_timer/include -I"E:/expansion branch/ESP32_P4_Launcher-main/components/lx_ui/include" -IC:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_driver_jpeg/include @"E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/toolchain/cflags" -fdiagnostics-color=always -fdiagnostics-color=always -ffunction-sections -fdata-sections -Wall -Werror=all -Wno-error=unused-function -Wno-error=unused-variable -Wno-error=unused-but-set-variable -Wno-error=deprecated-declarations -Wextra -Wno-error=extra -Wno-unused-parameter -Wno-sign-compare -Wno-enum-conversion -gdwarf-4 -ggdb -Os -freorder-blocks "-fmacro-prefix-map=E:/expansion branch/ESP32_P4_Launcher-main/launcher=." -fmacro-prefix-map=C:/Espressif/frameworks/esp-idf-v5.5.6=/IDF -fstrict-volatile-bitfields -fno-jump-tables -fno-tree-switch-conversion -std=gnu17 -Wno-old-style-declaration -MD -MT esp-idf/lx_loader/CMakeFiles/__idf_lx_loader.dir/lx_svc_jpeg.c.obj -MF esp-idf\lx_loader\CMakeFiles\__idf_lx_loader.dir\lx_svc_jpeg.c.obj.d -o esp-idf/lx_loader/CMakeFiles/__idf_lx_loader.dir/lx_svc_jpeg.c.obj -c "E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c"
+In function 'jpeg_geometry',
+    inlined from 'jpeg_geometry' at E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c:65:12:
+E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c:79:10: error: 'width' may be used uninitialized [-Werror=maybe-uninitialized]
+   79 |     *out = (papp_jpeg_info_t){
+      |     ~~~~~^~~~~~~~~~~~~~~~~~~~~
+   80 |         .width = width, .height = height, .stride_px = stride, .rows = rows,
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   81 |         .output_bytes = bytes, .alignment = alignment,
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   82 |     };
+      |     ~     
+E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c: In function 'jpeg_geometry':
+E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c:69:14: note: 'width' was declared here
+   69 |     uint32_t width, height, stride, rows;
+      |              ^~~~~
+In function 'jpeg_geometry',
+    inlined from 'jpeg_geometry' at E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c:65:12:
+E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c:79:10: error: 'height' may be used uninitialized [-Werror=maybe-uninitialized]
+   79 |     *out = (papp_jpeg_info_t){
+      |     ~~~~~^~~~~~~~~~~~~~~~~~~~~
+   80 |         .width = width, .height = height, .stride_px = stride, .rows = rows,
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   81 |         .output_bytes = bytes, .alignment = alignment,
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   82 |     };
+      |     ~     
+E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c: In function 'jpeg_geometry':
+E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c:69:21: note: 'height' was declared here
+   69 |     uint32_t width, height, stride, rows;
+      |                     ^~~~~~
+In function 'jpeg_geometry',
+    inlined from 'jpeg_geometry' at E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c:65:12:
+E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c:79:10: error: 'stride' may be used uninitialized [-Werror=maybe-uninitialized]
+   79 |     *out = (papp_jpeg_info_t){
+      |     ~~~~~^~~~~~~~~~~~~~~~~~~~~
+   80 |         .width = width, .height = height, .stride_px = stride, .rows = rows,
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   81 |         .output_bytes = bytes, .alignment = alignment,
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   82 |     };
+      |     ~     
+E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c: In function 'jpeg_geometry':
+E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c:69:29: note: 'stride' was declared here
+   69 |     uint32_t width, height, stride, rows;
+      |                             ^~~~~~
+In function 'jpeg_geometry',
+    inlined from 'jpeg_geometry' at E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c:65:12:
+E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c:79:10: error: 'rows' may be used uninitialized [-Werror=maybe-uninitialized]
+   79 |     *out = (papp_jpeg_info_t){
+      |     ~~~~~^~~~~~~~~~~~~~~~~~~~~
+   80 |         .width = width, .height = height, .stride_px = stride, .rows = rows,
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   81 |         .output_bytes = bytes, .alignment = alignment,
+      |         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   82 |     };
+      |     ~     
+E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c: In function 'jpeg_geometry':
+E:/expansion branch/ESP32_P4_Launcher-main/components/lx_loader/lx_svc_jpeg.c:69:37: note: 'rows' was declared here
+   69 |     uint32_t width, height, stride, rows;
+      |                                     ^~~~
+cc1.exe: some warnings being treated as errors
+ninja: build stopped: subcommand failed.

@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/CMakeFiles/bootloader
+E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/CMakeFiles/bootloader.rule
+E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/CMakeFiles/bootloader-complete.rule
+E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

@@ -1,0 +1,23 @@
+Command: ninja size
+[0/1] C:\WINDOWS\system32\cmd.exe /C "cd /D "E:\expansion branch\ESP32_P4_Launcher-main\launcher\build_waveshare_p4_7b" && E:\Espressif\tools\cmake\3.30.2\bin\cmake.exe -D IDF_SIZE_TOOL=E:/Espressif/python_env/idf5.5_py3.11_env/Scripts/python.exe;-m;esp_idf_size -D "MAP_FILE=E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/launcher_waveshare_p4_7b.map" -D OUTPUT_JSON= -P C:/Espressif/frameworks/esp-idf-v5.5.6/tools/cmake/run_size_tool.cmake"
+                            Memory Type Usage Summary                             
++--------------------------------------------------------------------------------+
+| Memory Type/Section | Used [bytes] | Used [%] | Remain [bytes] | Total [bytes] |
+|---------------------+--------------+----------+----------------+---------------|
+| External RAM        |      1550536 |     1.16 |      132667160 |     134217696 |
+|    .text            |      1026656 |     0.76 |                |               |
+|    .rodata          |       523352 |     0.39 |                |               |
+|    .init_array      |          272 |      0.0 |                |               |
+|    .appdesc         |          256 |      0.0 |                |               |
+| DIRAM               |       135706 |    30.47 |         309686 |        445392 |
+|    .text            |        87586 |    19.66 |                |               |
+|    .bss             |        31584 |     7.09 |                |               |
+|    .data            |        16388 |     3.68 |                |               |
+|    .noinit          |          148 |     0.03 |                |               |
+| HP core RAM         |          112 |     1.37 |           8080 |          8192 |
+|    .data            |           60 |     0.73 |                |               |
+|    .text            |           52 |     0.63 |                |               |
+| LP RAM              |           56 |     0.17 |          32712 |         32768 |
+|    .force_slow      |           32 |      0.1 |                |               |
+|    .rtc_reserved    |           24 |     0.07 |                |               |
++--------------------------------------------------------------------------------+

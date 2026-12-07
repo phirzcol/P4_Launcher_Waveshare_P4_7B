@@ -1,0 +1,9 @@
+
+
+# Load bootloader symbols
+set confirm off
+    add-symbol-file E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/bootloader/bootloader.elf
+set confirm on
+
+# Load application symbols
+file E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/launcher_waveshare_p4_7b.elf

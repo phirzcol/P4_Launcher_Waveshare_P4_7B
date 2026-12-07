@@ -1,0 +1,75 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=E:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DSDKCONFIG=sdkconfig.waveshare_p4_7b -DLX_BOARD=waveshare_p4_7b -DCCACHE_ENABLE=0 E:\expansion branch\ESP32_P4_Launcher-main\launcher
+-- IDF_TARGET is not set, guessed 'esp32p4' from sdkconfig 'E:/expansion branch/ESP32_P4_Launcher-main/launcher/sdkconfig.waveshare_p4_7b'
+-- Found Git: C:/Program Files/Git/cmd/git.exe (found version "2.55.0.windows.3")
+-- Component directory C:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_blockdev does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - OFF
+-- The C compiler identification is GNU 14.2.0
+-- The CXX compiler identification is GNU 14.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: E:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc.exe
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: E:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: E:/Espressif/tools/riscv32-esp-elf/esp-14.2.0_20260121/riscv32-esp-elf/bin/riscv32-esp-elf-g++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Building ESP-IDF components for target esp32p4
+NOTICE: Processing 1 dependencies:
+NOTICE: [1/1] idf (5.5.6)
+NOTICE: Skipping optional dependency: espressif/usb
+NOTICE: Processing 10 dependencies:
+NOTICE: [1/10] espressif/cmake_utilities (0.5.3)
+NOTICE: [2/10] espressif/eppp_link (1.1.6)
+NOTICE: [3/10] espressif/esp_codec_dev (1.2.0)
+NOTICE: [4/10] espressif/esp_hosted (1.4.7)
+NOTICE: [5/10] espressif/esp_lcd_ek79007 (1.0.4)
+NOTICE: [6/10] espressif/esp_serial_slave_link (1.1.2)
+NOTICE: [7/10] espressif/esp_wifi_remote (0.14.5)
+NOTICE: [8/10] espressif/usb_host_hid (1.2.1)
+NOTICE: [9/10] lvgl/lvgl (9.2.2)
+NOTICE: [10/10] idf (5.5.6)
+NOTICE: Skipping optional dependency: espressif/usb
+-- Project sdkconfig file E:/expansion branch/ESP32_P4_Launcher-main/launcher/sdkconfig.waveshare_p4_7b
+Loading defaults file E:/expansion branch/ESP32_P4_Launcher-main/launcher/sdkconfig.defaults...
+warning: unknown kconfig symbol 'SLAVE_IDF_TARGET_ESP32C6' assigned to 'y' in E:/expansion branch/ESP32_P4_Launcher-main/launcher/sdkconfig.defaults
+Loading defaults file E:/expansion branch/ESP32_P4_Launcher-main/boards/waveshare_p4_7b/sdkconfig.board...
+warning: unknown kconfig symbol 'SLAVE_IDF_TARGET_ESP32C6' assigned to 'y' in E:/expansion branch/ESP32_P4_Launcher-main/boards/waveshare_p4_7b/sdkconfig.board
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Adding linker script C:/Espressif/frameworks/esp-idf-v5.5.6/components/riscv/ld/rom.api.ld
+-- Found Python3: E:/Espressif/python_env/idf5.5_py3.11_env/Scripts/python.exe (found version "3.11.2") found components: Interpreter
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS - Success
+-- USING O3
+-- App "launcher_waveshare_p4_7b" version: 0.23.0
+-- Adding linker script E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/esp-idf/esp_system/ld/memory.ld
+-- Adding linker script E:/expansion branch/ESP32_P4_Launcher-main/launcher/build_waveshare_p4_7b/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script C:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_rom/esp32p4/ld/esp32p4.rom.ld
+-- Adding linker script C:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_rom/esp32p4/ld/esp32p4.rom.api.ld
+-- Adding linker script C:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_rom/esp32p4/ld/esp32p4.rom.rvfp.ld
+-- Adding linker script C:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_rom/esp32p4/ld/esp32p4.rom.wdt.ld
+-- Adding linker script C:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_rom/esp32p4/ld/esp32p4.rom.systimer.ld
+-- Adding linker script C:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_rom/esp32p4/ld/esp32p4.rom.version.ld
+-- Adding linker script C:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_rom/esp32p4/ld/esp32p4.rom.libc.ld
+-- Adding linker script C:/Espressif/frameworks/esp-idf-v5.5.6/components/esp_rom/esp32p4/ld/esp32p4.rom.newlib.ld
+-- Adding linker script C:/Espressif/frameworks/esp-idf-v5.5.6/components/soc/esp32p4/ld/esp32p4.peripherals.ld
+-- Using Hosted Wi-Fi
+-- ESP_LCD_EK79007: 1.0.4
+-- Configuring incomplete, errors occurred!

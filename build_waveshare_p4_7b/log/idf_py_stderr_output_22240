@@ -1,0 +1,1 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=E:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DLX_BOARD=waveshare_p4_7b -DCCACHE_ENABLE=1 E:\expansion branch\ESP32_P4_Launcher-main\launcher

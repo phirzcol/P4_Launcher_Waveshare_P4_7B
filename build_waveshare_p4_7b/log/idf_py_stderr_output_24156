@@ -1,0 +1,5 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=E:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DSDKCONFIG=sdkconfig.waveshare_p4_7b -DLX_BOARD=waveshare_p4_7b -DCCACHE_ENABLE=0 E:\expansion branch\ESP32_P4_Launcher-main\launcher
+CMake Error at E:/expansion branch/ESP32_P4_Launcher-main/boards/waveshare_p4_7b/board/CMakeLists.txt:11 (message):
+  Waveshare tablet requires ESP-Hosted SDIO, not SPI
+
+

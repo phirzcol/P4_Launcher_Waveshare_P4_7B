@@ -1,0 +1,5 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=E:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DLX_BOARD=waveshare_p4_7b -DCCACHE_ENABLE=1 E:\expansion branch\ESP32_P4_Launcher-main\launcher
+CMake Error at E:/expansion branch/ESP32_P4_Launcher-main/boards/waveshare_p4_7b/board/CMakeLists.txt:25 (message):
+  Initial Waveshare port requires PSRAM apps, FAST=0 and Wi-Fi retained
+
+
